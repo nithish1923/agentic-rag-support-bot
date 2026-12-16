@@ -10,10 +10,14 @@ from transformers import pipeline
 from langchain.chains import RetrievalQA
 from langchain_community.vectorstores.faiss import FAISS
 from langchain_community.embeddings import HuggingFaceEmbeddings
+from langchain_community.llms import HuggingFacePipeline
 
 from langchain.document_loaders import TextLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain.docstore.document import Document
+
+# Configure the page before issuing any Streamlit UI commands.
+st.set_page_config(page_title="Customer Support RAG Bot", layout="wide")
 
 # === Step 2: Initialize Embeddings and Vector Store ===
 EMBED_MODEL = "all-MiniLM-L6-v2"
@@ -51,7 +55,6 @@ llm = load_local_llm()
 qa_chain = RetrievalQA.from_chain_type(llm=llm, retriever=vectordb.as_retriever())
 
 # === Step 5: Streamlit UI ===
-st.set_page_config(page_title="Customer Support RAG Bot", layout="wide")
 st.title("🤖 Customer 360 Support Assistant (Free LLM + FAISS + LangChain)")
 
 user_query = st.text_input("Ask your support question (e.g., 'Why was I charged twice?')")
