@@ -1,0 +1,28 @@
+# Sample customer support knowledge base
+
+This file is a small, fictional knowledge base used to initialise the demo FAISS index.
+It does not describe a real company, account, product, or customer.
+
+## Billing and duplicate charges
+
+A pending card authorisation may appear alongside a completed transaction. A pending authorisation is not necessarily a second settled charge. Customers should compare the transaction status and reference before reporting a duplicate debit.
+
+If two transactions are both completed, the support team should collect the transaction references, dates, amounts, and payment method type before investigating. Never request a full card number, CVV, PIN, or one-time password.
+
+## Refund processing
+
+Refund timelines depend on the payment method and the merchant or bank processing cycle. A support representative should first confirm that the refund was approved and record the refund reference. The customer should then check the original payment method for the credit.
+
+If the expected timeframe has passed, escalate with the original transaction reference and refund reference. Do not promise a specific settlement date unless it is confirmed by the payment provider.
+
+## Account access
+
+Customers who cannot sign in should verify that they are using the registered email address and that their account is not temporarily locked. Password reset links should be requested only through the official application or website.
+
+Support staff must never ask customers to disclose passwords, one-time passwords, recovery codes, or other authentication secrets.
+
+## Order and delivery enquiries
+
+For an order-status enquiry, collect the order reference and check the latest fulfilment event. If tracking has not updated, explain that carrier scans can be delayed and follow the organisation's escalation process.
+
+Do not mark an order as delivered based only on an estimated delivery date.
